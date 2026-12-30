@@ -69,7 +69,7 @@ export function Footer() {
         {/* Divider */}
         <div className="border-t border-[#fafaf8]/10 mt-12 pt-8">
           <p className="text-center text-[#fafaf8]/50 text-sm">
-            © 2026 Pizzeria Da Marco. Tutti i diritti riservati.
+            Sito dimostrativo di Marco Digital Solutions: locale, menu, contatti e recensioni sono di fantasia.
           </p>
         </div>
       </div>

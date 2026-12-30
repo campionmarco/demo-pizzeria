@@ -42,7 +42,7 @@ export function ReviewsSection() {
             Cosa Dicono di Noi
           </h2>
           <p className="text-[#666666] text-lg">
-            Le recensioni dei nostri clienti soddisfatti
+            Recensioni di esempio: qui andranno quelle vere del tuo locale
           </p>
         </div>
 
