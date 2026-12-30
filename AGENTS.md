@@ -13,7 +13,7 @@ Sito demo one-page per una pizzeria/ristorante fittizio, usato come **portfolio/
 - **shadcn/ui** per i componenti UI base (in `components/ui/`) — riusa questi componenti invece di scriverne di nuovi da zero quando possibile
 - Package manager: **pnpm** (non usare npm/yarn per installare pacchetti — evita di generare un secondo lockfile)
 - Componenti sezione (`hero`, `reservation-section`, ecc.) sono in `components/`, uno per sezione, importati in ordine in `app/page.tsx`
-- **Il menu digitale vive nella sua pagina dedicata**, `app/menu/page.tsx` (route `/menu`), separata dalla home — non va reinserito in `app/page.tsx`. Il link alla pagina va nella navbar (`components/navbar.tsx`).
+- **Il menu è sia in home sia in `/menu`**: il componente è unico (`components/menu-section.tsx`), usato in `app/page.tsx` e in `app/menu/page.tsx`. I link di navbar e footer puntano alle sezioni della home (`/#sezione`), così funzionano anche da `/menu`.
 - Client Components (`"use client"`) solo dove serve interattività (form, tab, stato) — mantieni Server Components di default altrove
 
 ## Regole importanti quando modifichi questo codice

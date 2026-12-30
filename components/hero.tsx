@@ -31,7 +31,7 @@ export function Hero() {
           La vera pizza napoletana a Rovigo
         </h1>
         <p className="text-xl md:text-2xl text-[#fafaf8]/90 mb-10 font-light">
-          Dal 1945, ingredienti freschi e forno a legna
+          Dal 1987, ingredienti freschi e forno a legna
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a

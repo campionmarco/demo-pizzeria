@@ -1,11 +1,12 @@
 import { Instagram, Facebook } from "lucide-react"
+import Link from "next/link"
 
 const quickLinks = [
-  { href: "#home", label: "Home" },
-  { href: "#menu", label: "Menu" },
-  { href: "#prenota", label: "Prenota" },
-  { href: "#chi-siamo", label: "Chi Siamo" },
-  { href: "#contatti", label: "Contatti" },
+  { href: "/#home", label: "Home" },
+  { href: "/#menu", label: "Menu" },
+  { href: "/#prenota", label: "Prenota" },
+  { href: "/#chi-siamo", label: "Chi Siamo" },
+  { href: "/#contatti", label: "Contatti" },
 ]
 
 export function Footer() {
@@ -29,12 +30,12 @@ export function Footer() {
             <ul className="space-y-2">
               {quickLinks.map((link) => (
                 <li key={link.href}>
-                  <a
+                  <Link
                     href={link.href}
                     className="text-[#fafaf8]/70 hover:text-[#e8b84b] transition-colors"
                   >
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
